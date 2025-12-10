@@ -1,0 +1,100 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: 0;
+}
+
+h3 {
+  background: white;
+  color: #3a3845;
+}
+
+nav {
+  width: 1110px;
+  height: 1043vh;
+  gap: 40px;
+
+  .awl {
+    /* background-color: #3a3845; */
+    color: white;
+    img {
+      background-color: #3a3845;
+    }
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    /* background: #3a3845; */
+    color: #3a3845;
+    margin: 20px;
+    @media screen and (max-width: 768px) {
+      display: flex;
+      flex-direction: column;
+      flex-wrap: wrap;
+    }
+  }
+  .tany {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    /* background: #3a3845; */
+    color: #3a3845;
+    /* margin: 50px; */
+    @media screen and (max-width: 768px) {
+      display: flex;
+      flex-direction: column;
+      flex-wrap: wrap;
+    }
+  }
+  .talet {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    /* background: #3a3845; */
+    color: #3a3845;
+    @media screen and (max-width: 768px) {
+      display: flex;
+      flex-direction: column;
+      flex-wrap: wrap;
+    }
+  }
+  .rab3 {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    /* background: #3a3845; */
+    color: #3a3845;
+    @media screen and (max-width: 768px) {
+      display: flex;
+      flex-direction: column;
+      flex-wrap: wrap;
+    }
+  }
+  .footer {
+    display: flex;
+    align-items: center;
+
+    .two {
+      background-color: #3a3845;
+      color: white;
+    }
+    .three {
+      background-color: #3a3845;
+      color: white;
+      margin-left: 700px;
+      width: 100px;
+    }
+  }
+  @media screen and (max-width: 768px) {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+  }
+}
